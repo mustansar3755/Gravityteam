@@ -1,0 +1,16 @@
+.learnMore {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  position: relative;
+  max-width: max-content;
+}
+.learnMore::before {
+  content: "";
+  position: absolute;
+  width: 80%;
+  height: 2px;
+  background-image: linear-gradient(45deg, #665dcd, #5fa4e6, #d2ab67);
+  bottom: -10px;
+}
